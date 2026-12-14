@@ -38,3 +38,20 @@ print(first, middle, last)
 height, width = (480, 640)
 print(height * width)
 
+
+# Names are references: identity and aliasing
+# Assignment never copies a mutable object; it just adds another name. This is the source of many ML bugs (e.g. modifying X also changes your "backup")
+
+a = [1, 2, 3]
+b = a          # b is another name for the SAME list
+b.append(4)
+print(a)
+c = a.copy()   # a real (shallow) copy
+c.append(5)
+print(a, c)
+print(a is b, a is c, a == c)
+n = 5
+m_ = n
+n = n + 1
+print(n, m_)     # numbers are immutable: m_ is unaffected
+
