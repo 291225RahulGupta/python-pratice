@@ -38,3 +38,17 @@ print(inf, -inf, inf > 10**100)
 print(nan == nan, math.isnan(nan), nan > 1, nan < 1)
 print(inf - inf, 0*inf)
 print(math.isinf(inf), math.isfinite(3.0))
+
+
+# Arithmetic operators on numbers
+print(7 / 2, 7 // 2, 7 % 2, 2 ** 10)
+print(-7 // 2, -7 % 2)     # floor division goes DOWN: -3.5 -> -4 (towards the -inf)
+print(7.5 // 2, 7.5 % 2)   # works on floats too
+print(divmod(17,5))        # (quotient, remainder) together (a // b, a % b) (17/5 = 3 remainder 2 ((quotient=3,remainder=2)))
+print(10 / 5, type(10 / 5)) # / ALWAYS returns a float
+print(2 ** -1, 4 ** 0.5)
+print(abs(-3.2), pow(2, 5), pow(2, 5, 7)) # pow with 3 args = modular power (pow(base,exponent,modulus))  (32 mod 7 = 4)
+
+""" Rule: int op int gives int (except /), anything involving a float gives float. """
+print(type(3 + 4), type(3 + 0.4), type(3 * 1.0))
+print(type(6 / 3), type(6 // 3), type(2 ** 3), type(2 ** -3))
