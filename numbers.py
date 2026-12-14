@@ -77,3 +77,9 @@ except OverflowError as e:
     print("OverflowError:", e)
 print(1e308 * 10)              # float arithmetic overflow gives inf (no error)
 
+# bool is a number too
+
+print(True + True, True * 10, False + 5)
+print(isinstance(True, int))
+preds_correct = [True, False, True, True]
+print(sum(preds_correct), sum(preds_correct) / len(preds_correct))    # counts and accuracy
