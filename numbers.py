@@ -11,3 +11,22 @@ print(bin(10), oct(15), hex(255))
 print(int("1010", 2), int("ff", 16))
 print(type(5), (5).bit_count())           # bit_length() : count total length, bit_count() : count total 1's
 
+
+# float - decimal numbers
+
+""" 64-bit IEEE-754 "double": about 15-17 significant decimal digits."""
+""" Literals: 3.14, .5, 5., 1e-3(=0.001), 6.02e23, -2.5E4"""
+""" Use for learning rates, losses, weights, probabilities,metrics."""
+""" Floats are approximations in binary, so some decimals are stored with tiny errors."""
+
+import math
+print(0.1 + 0.2)
+print(0.1 + 0.2 == 0.3)
+print(math.isclose(0.1 + 0.2, 0.3))
+print(abs((0.1 + 0.2) - 0.3) < 1e-9)
+print(1e-3, 6.02e23, 2.5E4)
+print(10 / 3)
+
+""" Never test floats with ==. Use math.isclose(a,b) or abs(a-b) < tolerance. 
+The same rule applies to comparing losses, probabilities and metrics in ML code."""
+
