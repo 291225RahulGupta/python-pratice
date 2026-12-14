@@ -88,3 +88,14 @@ for ch in "machine learning":
     if ch in "aeiou":
         vowels += 1
 print("vowels:",vowels)
+
+# ML example: tiny text preprocessing
+review = " I LOVED this movie!!! Best film, ever. "
+lowered = review.lower().strip()
+no_punct = ""
+for ch in lowered:
+    if ch.isalnum() or ch == " ":      # keeps letters, digits, spaces
+        no_punct += ch 
+tokens = no_punct.split()
+print(tokens)
+print(len(tokens), "tokens;", len(set(tokens)), "unique") 
