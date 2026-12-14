@@ -75,8 +75,23 @@ print("outside the if")
 # Deleting names, scope and common errors
 temp = 99
 del(temp)      # removes the name
-print(temp)    # NameError: name 'temp' is not defined
+print(temp)   # NameError: name 'temp' is not defined
 
 """Scope: a name created at the top level of a file is global. Names created inside a function exist 
 only there. for this guide all variables are global; keep that in mind when you later write functions"""
+
+
+# A hyper-parameter block
+"""In ML scripts you usually collect settings at the top, with UPPER_CASE names and digit separators 
+for readability"""
+
+SEED = 42
+LEARNING_RATE = 1e-3    # scientific notation = 0.001
+BATCH_SIZE = 32
+EPOCHS = 10
+NUM_SAMPLES = 1_000_000   # underscores are ignored: easier to read
+OPTIMIZER = "adam"
+SHUFFLE = True
+MAX_DEPTH = None        # None = "no limit / not set"
+print(LEARNING_RATE, NUM_SAMPLES, MAX_DEPTH)
 
