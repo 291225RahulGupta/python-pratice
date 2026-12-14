@@ -26,3 +26,15 @@ import keyword
 print(keyword.iskeyword("class"), keyword.iskeyword("print"), keyword.iskeyword("match"))
 print(keyword.iskeyword("match"), keyword.issoftkeyword("match"), keyword.iskeyword("case"), keyword.issoftkeyword("case'"))
 print(keyword.kwlist[:35])
+
+# Multiple assignment, swapping , unpacking
+
+a, b , c = 1, 2, 3      # tuple unpacking (any value go in any variable)
+x = y = z = 0           # same value to serval names
+a, b = b, a             # swap without a temporary variable
+print(a, b, c, x, y, z)
+first, *middle, last = [10, 20, 30, 40, 50]   # star collects the rest
+print(first, middle, last)
+height, width = (480, 640)
+print(height * width)
+
