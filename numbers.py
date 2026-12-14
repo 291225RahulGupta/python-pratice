@@ -83,3 +83,13 @@ print(True + True, True * 10, False + 5)
 print(isinstance(True, int))
 preds_correct = [True, False, True, True]
 print(sum(preds_correct), sum(preds_correct) / len(preds_correct))    # counts and accuracy
+
+
+# complex, Decimal and fraction (brief)
+
+from decimal import Decimal
+from fractions import Fraction
+print(3 + 4j, abs(3 + 4j))      # complex numbers (used in signal processing / FFT)
+print(Decimal("0.1") + Decimal("0.2"))   # exact decimal arithmetic (money)
+print(Fraction(1, 3) + Fraction(1, 6))   # exact rational arithmetic 
+
