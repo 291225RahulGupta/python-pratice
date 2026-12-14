@@ -78,3 +78,13 @@ words = ["a", "b", "c"]
 print(" - ".join(words), ",".join(words))
 print("7".zfill(3), "ml".center(10, "*"), "42".isdigit(), "4.2".isdigit())
 print(ord("A"), chr(66), "abc" < "abd")
+
+# Iterating over a string
+
+for ch in "ML":
+    print(ch, ord(ch))
+vowels = 0
+for ch in "machine learning":
+    if ch in "aeiou":
+        vowels += 1
+print("vowels:",vowels)
