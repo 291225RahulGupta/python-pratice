@@ -13,3 +13,10 @@ x = "ten"
 print(x, type(x))
 x = x + "!"
 print(x)
+
+# Re-assignment uses the old value: the right side is evaluted first, then the name is rebound.
+
+step = 1
+step = step + 1    # right side uses old value 1, so step becomes 2
+step += 1          # shorthand for step = step + 1
+print(step)
