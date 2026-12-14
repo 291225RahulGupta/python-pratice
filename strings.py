@@ -27,3 +27,16 @@ try:
     print(s[10])          # a single bad index does
 except IndexError as e:
     print("IndexError:", e)
+
+# Immutability, concatenation, repetition, membership
+
+s = "deep"
+try:
+    s[0] = "D"
+except TypeError as e:
+    print("TypeError:", e)
+s = "D" + s[1:]      # build a NEW string instead
+print(s)
+print("ab" + "cd", "ab" * 3, "-" * 20)
+print("eep" in "deep", "x" not in "deep", len("deep"))
+print("apple" < "banana", "Zebra" < "apple", "10" < "9")    # compared character by character
