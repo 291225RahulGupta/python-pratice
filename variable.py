@@ -72,3 +72,11 @@ if total > 5:
 print("outside the if")
 
 
+# Deleting names, scope and common errors
+temp = 99
+del(temp)      # removes the name
+print(temp)    # NameError: name 'temp' is not defined
+
+"""Scope: a name created at the top level of a file is global. Names created inside a function exist 
+only there. for this guide all variables are global; keep that in mind when you later write functions"""
+
