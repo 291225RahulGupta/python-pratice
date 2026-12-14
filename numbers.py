@@ -1,3 +1,15 @@
+import sys
+from pathlib import Path
+
+script_dir = Path(__file__).resolve().parent
+
+sys.path = [
+    p for p in sys.path
+    if Path(p or ".").resolve() != script_dir
+]
+
+
+
 # int - Whole numbers
 
 """ Any Size: python integers never overflow (unlike int32/int64 in C or Numpy)."""
