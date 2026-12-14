@@ -40,3 +40,41 @@ print(s)
 print("ab" + "cd", "ab" * 3, "-" * 20)
 print("eep" in "deep", "x" not in "deep", len("deep"))
 print("apple" < "banana", "Zebra" < "apple", "10" < "9")    # compared character by character
+
+
+# The most useful string methods
+""" Methods return NEW strings; they never change the original. """
+
+text = " Machine Learning is FUN, really fun "
+print(text.lower())                   # all characters are in lowercase
+print(text.upper())                   # all characters are in uppercase
+print(text.title())                   # words of first character is only uppercase and remaining in lower case
+print(text.strip())                   # remove surrounding whitespace both sides
+print(text.lstrip())                  # remove surrounding whitespace left side
+print(text.rstrip())                  # remove surrounding whitespace right side
+print(text.split())                   # s.split(sep)   cut into a list given sep, if not given then split on any whitespace
+print("-".join(["1", "2", "3"]))      # sep.join(list)  glue a list of strings, if sep not given then output(123)
+print(text.replace("rea","R"))        # s.replace(old,new) replace all occurences
+print(text.find("FUN"))               # position (find gives -1 if missing; index raises)
+print(text.index("FUN"))              # find,index give only first occurunce index number
+print(text.count("ea"))               # how many times
+print(text.startswith(" Mac"))        # test prefix
+print(text.endswith(" "))             # test suffix
+print(text.isdigit())                 # charcters class texts (digits present)
+print(text.isalpha())                 # charcters class texts (alphabet present)               
+print(text.isalnum())                 # charcters class texts (both present)
+print(text.splitlines())              # split into lines
+print(text.encode())                  # text <-> bytes file and network IO
+print("7".zfill(6))                   # padding output(000007)
+print("17".center(6))                 # padding output(   17  )
+
+
+clean = text.strip().lower()
+print(clean)
+print(clean.split())                  # no argument: split on any whitespace
+print(clean.replace("fun","great"))
+print(clean.count("fun"), clean.find("learning"), clean.startswith("machine"))
+words = ["a", "b", "c"]
+print(" - ".join(words), ",".join(words))
+print("7".zfill(3), "ml".center(10, "*"), "42".isdigit(), "4.2".isdigit())
+print(ord("A"), chr(66), "abc" < "abd")
