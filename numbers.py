@@ -30,3 +30,11 @@ print(10 / 3)
 """ Never test floats with ==. Use math.isclose(a,b) or abs(a-b) < tolerance. 
 The same rule applies to comparing losses, probabilities and metrics in ML code."""
 
+# Special float values: inf and nan
+import math
+inf = float("inf")
+nan = float("nan")
+print(inf, -inf, inf > 10**100)
+print(nan == nan, math.isnan(nan), nan > 1, nan < 1)
+print(inf - inf, 0*inf)
+print(math.isinf(inf), math.isfinite(3.0))
