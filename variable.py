@@ -20,3 +20,9 @@ step = 1
 step = step + 1    # right side uses old value 1, so step becomes 2
 step += 1          # shorthand for step = step + 1
 print(step)
+
+# Reserved words include (keywords) 
+import keyword
+print(keyword.iskeyword("class"), keyword.iskeyword("print"), keyword.iskeyword("match"))
+print(keyword.iskeyword("match"), keyword.issoftkeyword("match"), keyword.iskeyword("case"), keyword.issoftkeyword("case'"))
+print(keyword.kwlist[:35])
