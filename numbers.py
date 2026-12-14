@@ -63,3 +63,17 @@ print(math.exp(1), math.log(math.e), math.log10(1000), math.log2(8), math.log(8,
 print(math.factorial(5), math.comb(5,2), math.prod([1, 2, 3, 4]), math.isqrt(17))   # isqrt retruns the integer part
 print(math.sin(math.pi/2), math.cos(0), math.degrees(math.pi))
 print(max(3, 9, 4), min(3, 9, 4), sum([1, 2, 3]))
+
+
+# Numeric limits and overflow of floats
+
+import math, sys
+print(sys.float_info.max)
+print(sys.float_info.epsilon)
+print(len(str(10 ** 400)))     # int: no problem (a 401-digit number)
+try:
+    print(math.exp(1000))      # float function: overflow error
+except OverflowError as e:
+    print("OverflowError:", e)
+print(1e308 * 10)              # float arithmetic overflow gives inf (no error)
+
