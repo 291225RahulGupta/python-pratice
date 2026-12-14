@@ -55,3 +55,20 @@ m_ = n
 n = n + 1
 print(n, m_)     # numbers are immutable: m_ is unaffected
 
+
+# Comments, docstrings, indentation, line continuation
+
+# This is a commit: python ignores it 
+lr = 0.1   # inline commit explaining the value
+"""A string on its own line acts as a multi-line commit / docstring."""
+
+total = (1 + 2 +
+         3 + 4)      # parentheses allow a statement to span lines
+print(total)
+
+if total > 5:
+    print("big")         # 4 spaces of indentation define the block
+    print("still inside the if")
+print("outside the if")
+
+
