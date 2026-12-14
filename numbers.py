@@ -52,3 +52,14 @@ print(abs(-3.2), pow(2, 5), pow(2, 5, 7)) # pow with 3 args = modular power (pow
 """ Rule: int op int gives int (except /), anything involving a float gives float. """
 print(type(3 + 4), type(3 + 0.4), type(3 * 1.0))
 print(type(6 / 3), type(6 // 3), type(2 ** 3), type(2 ** -3))
+
+
+# Rounding and the math module
+import math
+print(round(3.14159, 2), round(2.5), round(3.5), round(-2.5), round(-3.5))     # banker's rounding: .5 -> even
+print(math.floor(3.7), math.ceil(3.2), math.trunc(-3.7), int(-3.7))
+print(math.sqrt(16), math.pi, math.e)
+print(math.exp(1), math.log(math.e), math.log10(1000), math.log2(8), math.log(8,2))    # log((number,base))
+print(math.factorial(5), math.comb(5,2), math.prod([1, 2, 3, 4]), math.isqrt(17))   # isqrt retruns the integer part
+print(math.sin(math.pi/2), math.cos(0), math.degrees(math.pi))
+print(max(3, 9, 4), min(3, 9, 4), sum([1, 2, 3]))
